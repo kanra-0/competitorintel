@@ -1,0 +1,154 @@
+{
+  "langfuse": {
+    "landing": "https://langfuse.com",
+    "pricing": "https://langfuse.com/pricing",
+    "docs": "https://langfuse.com/docs",
+    "blog": "https://langfuse.com/blog",
+    "changelog": "https://langfuse.com/changelog",
+    "llms_txt": "https://langfuse.com/llms.txt",
+    "sitemap": "https://langfuse.com/sitemap.xml",
+    "notes": "Sitemap returned 404 but llms.txt works. Full access allowed."
+  },
+  "langsmith": {
+    "landing": "https://www.langchain.com",
+    "pricing": "https://www.langchain.com/pricing",
+    "docs": "https://docs.langchain.com/langsmith",
+    "blog": "https://www.langchain.com/blog",
+    "llms_txt": null,
+    "sitemap": null,
+    "notes": "Blog redirects from blog.langchain.dev. No llms.txt found."
+  },
+  "helicone": {
+    "landing": "https://www.helicone.ai",
+    "pricing": "https://www.helicone.ai/pricing",
+    "docs": "https://docs.helicone.ai",
+    "blog": "https://www.helicone.ai/blog",
+    "comparisons": "https://www.helicone.ai/comparison/",
+    "llms_txt": "https://www.helicone.ai/llms.txt",
+    "sitemap": "https://www.helicone.ai/sitemap-0.xml",
+    "docs_sitemap": "https://docs.helicone.ai/sitemap.xml",
+    "notes": "Massive programmatic comparison pages (model vs model). Blocks /api/, /v1*, /v2*. Has agent-course page."
+  },
+  "arize": {
+    "landing": "https://arize.com",
+    "pricing": "https://arize.com/pricing",
+    "docs": "https://docs.arize.com",
+    "blog": "https://arize.com/blog/",
+    "sitemap": "https://arize.com/sitemap_index.xml",
+    "community": "https://community.arize.com/sitemap.xml",
+    "notes": "WordPress-based. 900+ blog posts. Has community forum. Allows everything except /wp-admin/."
+  },
+  "maxim": {
+    "landing": "https://www.getmaxim.ai",
+    "pricing": "https://www.getmaxim.ai/pricing",
+    "blog": "https://www.getmaxim.ai/blog/",
+    "changelog": "https://changelog.getmaxim.ai/",
+    "articles": "https://getmaxim.ai/articles/",
+    "resources": "https://www.getmaxim.ai/resources/",
+    "sitemap": "https://www.getmaxim.ai/sitemaps/sitemap.xml",
+    "blog_sitemap": "https://www.getmaxim.ai/blog/sitemap.xml",
+    "notes": "Full access. Has separate blog, articles, changelog, and resources sections. Also has 'bifrost' section."
+  },
+  "braintrust": {
+    "landing": "https://www.braintrust.dev",
+    "pricing": "https://www.braintrust.dev/pricing",
+    "docs": "https://www.braintrust.dev/docs",
+    "blog": "https://www.braintrust.dev/blog",
+    "articles": "https://www.braintrust.dev/articles",
+    "foundations": "https://www.braintrust.dev/foundations",
+    "encyclopedia": "https://www.braintrust.dev/encyclopedia",
+    "customers": "https://www.braintrust.dev/customers",
+    "manifesto": "https://www.braintrust.dev/manifesto",
+    "llms_txt": "https://www.braintrust.dev/llms.txt",
+    "sitemap": "https://www.braintrust.dev/sitemap.xml",
+    "notes": "Rich site — has foundations (tutorials), encyclopedia (100+ terms), 130+ blog posts, 110+ articles, 11 case studies. Blocks /app/, /api/, /playground/."
+  },
+  "raindrop": {
+    "landing": "https://www.raindrop.ai",
+    "blog": "https://www.raindrop.ai/blog/",
+    "notes": "Smaller site. Focus on 'agents fail silently' / 'Sentry for AI' narrative. Less SEO content."
+  },
+  "galileo": {
+    "landing": "https://galileo.ai",
+    "pricing": "https://galileo.ai/pricing",
+    "products": "https://galileo.ai/products",
+    "blog": "https://galileo.ai/blog",
+    "learn": "https://galileo.ai/learn",
+    "case_studies": "https://galileo.ai/case-studies",
+    "research": "https://galileo.ai/research",
+    "eval_engineering_book": "https://galileo.ai/eval-engineering-book",
+    "model_hub": "https://galileo.ai/model-hub",
+    "sitemap": "https://galileo.ai/sitemap.xml",
+    "notes": "Very rich — products (signals, protect, luna, autotune, agent-reliability), 800+ blog posts, case studies, eval engineering book, webinars, model hub. Cisco acquired May 2026."
+  },
+  "latitude": {
+    "landing": "https://latitude.so",
+    "solutions_observability": "https://latitude.so/solutions/observability",
+    "solutions_evaluation": "https://latitude.so/solutions/llm-evaluation",
+    "solutions_agents": "https://latitude.so/solutions/agents",
+    "solutions_prompt_management": "https://latitude.so/solutions/prompt-management",
+    "solutions_annotations": "https://latitude.so/solutions/annotations",
+    "blog": "https://latitude.so/blog",
+    "changelog": "https://latitude.so/changelog",
+    "resources": "https://latitude.so/resources",
+    "claude_code": "https://latitude.so/claude-code",
+    "sitemap": "https://latitude.so/sitemap.xml",
+    "notes": "750+ blog posts. Solutions pages organized by use case. Has Claude Code integration page. Hackathon S25. Evals platform + data platform."
+  },
+  "agentops": {
+    "landing": "https://agentops.ai",
+    "docs": "https://docs.agentops.ai",
+    "sitemap": null,
+    "notes": "No sitemap. Positioning: 'Trace, Debug & Deploy Reliable AI Agents'. Free: 5k events. Pro: $40+/mo. Enterprise: custom. 40+ enterprise logos (Microsoft, Google, Meta, Samsung). Features: Time Travel Debugging, token/cost tracking, fine-tuning (25x cheaper). 400+ LLMs/frameworks."
+  },
+  "patronus": {
+    "landing": "https://www.patronus.ai",
+    "pricing": "https://www.patronus.ai/pricing",
+    "products": "https://www.patronus.ai/products",
+    "features": "https://www.patronus.ai/product/features",
+    "agents": "https://www.patronus.ai/agents",
+    "blog": "https://www.patronus.ai/blog",
+    "research": "https://www.patronus.ai/research",
+    "case_studies": "https://www.patronus.ai/case-studies",
+    "solutions_llm_testing": "https://www.patronus.ai/llm-testing",
+    "solutions_agent_dev": "https://www.patronus.ai/ai-agent-development",
+    "solutions_reliability": "https://www.patronus.ai/ai-reliability",
+    "sitemap": "https://www.patronus.ai/sitemap.xml",
+    "notes": "LLM eval + guardrails. Products: Percival, agents. Solutions by use case (finance, customer service, data science). 8 case studies (Etsy, Weaviate, etc). 27 blog posts. Only allows /llm in robots.txt (restrictive)."
+  },
+  "pydantic_logfire": {
+    "landing": "https://pydantic.dev/logfire",
+    "docs": "https://logfire.pydantic.dev",
+    "notes": "Blocks all crawling except /clients/. Positioning: 'AI Observability Platform for LLMs, Apps & AI Agents'. Free: 10M spans/month. SOC2/HIPAA/GDPR. Multi-language (Python, JS/TS, Rust). OpenTelemetry native. Full-stack traces (not just LLM). SQL query interface. Pydantic Evals integration. Self-hosting for enterprise."
+  },
+  "laminar": {
+    "landing": "https://laminar.sh",
+    "pricing": "https://laminar.sh/pricing",
+    "blog": "https://laminar.sh/blog",
+    "articles": "https://laminar.sh/article",
+    "llms_txt": "https://laminarai.com/llms.txt",
+    "sitemap": "https://laminar.sh/sitemap.xml",
+    "notes": "YC S24. OSS Apache 2.0. Rust ingestor. Purpose-built for long-running agents. Active comparison content (vs Langfuse, vs Braintrust). Redirects from lmnr.ai to laminar.sh."
+  },
+  "comet_opik": {
+    "landing": "https://www.comet.com/site/products/opik/",
+    "docs": "https://www.comet.com/docs/opik",
+    "docs_sitemap": "https://www.comet.com/docs/opik/sitemap.xml",
+    "blog": "https://www.comet.com/site/blog/",
+    "sitemap": "https://www.comet.com/site/sitemap_index.xml",
+    "notes": "Massive product. Opik = their LLM/agent obs tool. Tracing, evals (20+ metrics), playground, guardrails, optimization algos (Bayesian, evolutionary, GEPA), 60+ integrations, gateway. Self-hostable. Weekly changelog since Sep 2024."
+  },
+  "datadog": {
+    "landing": "https://www.datadoghq.com/product/llm-observability/",
+    "pricing": "https://www.datadoghq.com/pricing/",
+    "docs": "https://docs.datadoghq.com/llm_observability/",
+    "blog": "https://www.datadoghq.com/blog/",
+    "notes": "Incumbent giant. LLM Observability as product extension. Free 40K spans, Pro 60/mo for 100K. Full-stack correlation (APM + LLM + infra). 60% Fortune 500. Enterprise default. Not agent-specific but massive reach."
+  },
+  "judgment_labs": {
+    "landing": "https://judgmentlabs.ai",
+    "blog": "https://judgmentlabs.ai/blogs",
+    "sitemap": "https://judgmentlabs.ai/sitemap.xml",
+    "notes": "32M Series A led by Lightspeed (May 2026). \"Continuous improvement stack for agents.\" Agent swarms for triage. Slack integration for queries. Pre-deployment testing. Agent Judge research. MCP support. Small site (3 blogs). Just launched."
+  }
+}
